@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hwelth · Privacy policy</title>
-<meta name="description" content="How Hwelth handles your data: on-device by default, with optional sign-in, optional cloud backup, and ads served by Google AdMob.">
+<meta name="description" content="How Hwelth handles your data: stored on your phone, with an optional account and cloud backup, and ads from Google AdMob.">
 <meta name="theme-color" content="#2F6FDE">
 <style>
   :root {
@@ -107,15 +107,15 @@
   <p>Your health data stays on your phone unless you choose to back it up.</p>
   <div class="pills">
     <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Account optional</span>
-    <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Cloud backup optional</span>
-    <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Works offline</span>
+    <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Health data never shared with advertisers</span>
+    <span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Tracking works offline</span>
   </div>
 </header>
 
 <main>
 <div class="sheet">
-  <p class="updated">Last updated: 14 December 2026</p>
-  <p class="intro">Hwelth is a food, fasting, water, weight and step tracker. Your information stays on your phone unless you sign in and choose to back it up. The app shows ads from Google AdMob, which collects some data as described below.</p>
+  <p class="updated">Last updated: 15 December 2026</p>
+  <p class="intro">Hwelth is a food, fasting, water, weight and step tracker. Your information is stored on your phone. An account and cloud backup are optional, and the app shows ads.</p>
 
   <section>
     <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></span>What Hwelth stores</h2>
@@ -126,45 +126,25 @@
       <li>Daily step counts.</li>
       <li>Your reminder and app settings.</li>
     </ul>
-    <p class="note">You can use Hwelth without an account. Your health data is not sent anywhere unless you sign in and back it up. It is never sold, and it is never used for ads.</p>
+    <p class="note">Hwelth never sells your information, and none of your health data (food, fasts, water, weight, steps or profile) is shared with advertisers.</p>
   </section>
 
   <section>
-    <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg></span>Account and sign-in (optional)</h2>
-    <p>You can sign in with Google or with an email and password. Sign-in is handled by Google Firebase Authentication. When you sign in, Firebase stores your name, email address and a user ID for your account.</p>
-    <p>Your account is used only to sign you in and to keep your cloud backup. You can sign out at any time.</p>
+    <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a5 5 0 01-.6-9.96A6 6 0 0118 9a4 4 0 01-1 9H7z"/></svg></span>Optional account and cloud backup</h2>
+    <p>You can use Hwelth without an account. If you choose to sign in with Google or with an email and password, sign-in is handled by Google Firebase Authentication, which stores your email address, your name (if you give one) and a user ID.</p>
+    <p>When you tap "Back up now", a copy of your Hwelth data is uploaded to Google Cloud Firestore, in a space only your account can read. It is kept until you make a new backup or delete your account. "Restore" downloads it to your phone. Google processes this data on our behalf under the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>. Data is encrypted in transit and at rest.</p>
   </section>
 
   <section>
-    <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a5 5 0 01-.5-9.97A6 6 0 0118 9a4.5 4.5 0 01-.5 9H7z"/></svg></span>Cloud backup (optional)</h2>
-    <p>If you are signed in and tap "Back up now", Hwelth uploads a copy of your data to Google Cloud Firestore. The backup includes your profile, food logs, saved foods, weight, fasting, water and step data, and app settings.</p>
-    <ul>
-      <li>Each backup is stored under your own account, and only your signed-in account can read it.</li>
-      <li>It is encrypted in transit (HTTPS) and stored on Google's servers, which encrypt data at rest.</li>
-      <li>It is used only to restore your data. It is not shared, sold, or used for ads.</li>
-      <li>Nothing is uploaded unless you back up. A new backup replaces the previous one.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 15l2-6 2 6M7.7 13h2.6M14 9v6h1.5a3 3 0 000-6H14z"/></svg></span>Ads</h2>
-    <p>Hwelth shows banner ads served by Google AdMob. To show and measure ads, AdMob collects and shares with Google:</p>
-    <ul>
-      <li>Your device's advertising ID.</li>
-      <li>Approximate location, based on your IP address.</li>
-      <li>App interactions, such as ad views and taps.</li>
-      <li>Crash logs and diagnostics.</li>
-    </ul>
-    <p>Google uses this data for advertising, analytics and fraud prevention. Your health data is never shared with AdMob.</p>
-    <p>You can change your ad consent choices under "Ad privacy choices" on the Profile screen (where available in your region), and you can reset or delete your advertising ID in Android settings. Learn more in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a>.</p>
+    <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15l2-6 2 6M7.7 13h2.6M14 9v6h1.5a2 2 0 002-2v-2a2 2 0 00-2-2H14z"/></svg></span>Ads</h2>
+    <p>Hwelth shows banner ads from Google AdMob to keep the app free. You can also choose to watch a rewarded video ad from AdMob ("Remove ads" on the Home screen) to turn the banner off for 24 hours. AdMob may collect your device's advertising ID, IP address (for approximate location), general app usage, and crash and diagnostic data to show and measure ads, and, where you allow it, personalised ads. In the EEA, UK and Switzerland you are asked for consent first, and you can change your choice any time with "Ad privacy choices" in Settings (Profile, then the gear icon). You can also reset or delete your advertising ID in Android settings. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from apps that use its services</a>. Hwelth never passes your health data to the ad service.</p>
   </section>
 
   <section>
     <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></span>Permissions and why they're needed</h2>
     <div class="perms">
-      <div class="perm"><strong>Camera and photos</strong><span>Only when you tap Scan label or Photo guess: reading a nutrition label, or guessing a food from a photo. Both happen on your phone. Photos are never uploaded, and they aren't kept after they've been read.</span></div>
+      <div class="perm"><strong>Camera and photos</strong><span>Only when you tap Scan label, Photo guess or the barcode button: reading a nutrition label or a barcode, or guessing a food from a photo. All of this happens on your phone. Photos are never uploaded, and they aren't kept after they've been read.</span></div>
       <div class="perm"><strong>Physical activity</strong><span>Reading your phone's built-in step counter to show daily steps. Only the count is stored.</span></div>
-      <div class="perm"><strong>Internet</strong><span>Signing in, cloud backup and restore, and loading ads. Food scanning and tracking work offline.</span></div>
       <div class="perm"><strong>Notifications</strong><span>Fasting, meal and water reminders that you turn on.</span></div>
       <div class="perm"><strong>Alarms and starting at boot</strong><span>Making reminders fire on time, and re-arming them after the phone restarts.</span></div>
     </div>
@@ -174,24 +154,15 @@
   <section>
     <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></span>Backups</h2>
     <ul>
-      <li><strong>Backup files you make.</strong> "Back up" on the Profile screen saves your data to a file in a place you choose, such as your Downloads folder or Google Drive. That file is under your control. Anyone who has it can read the data in it, so store it carefully.</li>
+      <li><strong>Backup files you make.</strong> "Back up" in Settings (Profile, then the gear icon) saves your data to a file in a place you choose, such as your Downloads folder or Google Drive. That file is under your control. Anyone who has it can read the data in it, so store it carefully.</li>
       <li><strong>Android's own backup.</strong> If Android backup is turned on for your Google account, Android may include Hwelth's data in that backup. Google handles that backup under its own privacy policy, and you can turn it off in Android settings.</li>
     </ul>
   </section>
 
-  <section>
+  <section id="delete-account">
     <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></span>Deleting your data</h2>
     <p>Uninstalling Hwelth, or clearing its storage in Android settings, deletes everything it stored on your phone. Backup files you made are not deleted, so delete those yourself.</p>
-  </section>
-
-  <section id="delete-account">
-    <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg></span>Delete your account</h2>
-    <p>You can delete your Hwelth account and its cloud backup in either of these ways:</p>
-    <ul>
-      <li><strong>In the app:</strong> open Profile, then Account, and tap "Delete account". Your account and cloud backup are deleted right away.</li>
-      <li><strong>By email:</strong> write to <a href="mailto:zezalgames@gmail.com?subject=Delete%20my%20Hwelth%20account">zezalgames@gmail.com</a> from the email address of your Hwelth account and ask for it to be deleted. Your account and all its cloud data are deleted within 30 days.</li>
-    </ul>
-    <p>Deleting your account removes your name, email address, user ID and cloud backup. Data on your phone stays until you uninstall the app or clear its storage. Data that AdMob collected is handled by Google under its own policies.</p>
+    <p>To delete your account and its cloud backup, tap "Delete account" in Settings (Profile, then the gear icon). If you no longer have the app, email the address below from your account's email and we will delete it within 30 days.</p>
   </section>
 
   <section>
