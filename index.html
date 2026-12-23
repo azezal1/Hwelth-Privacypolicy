@@ -114,25 +114,27 @@
 
 <main>
 <div class="sheet">
-  <p class="updated">Last updated: 15 December 2026</p>
-  <p class="intro">Hwelth is a food, fasting, water, weight and step tracker. Your information is stored on your phone. An account and cloud backup are optional, and the app shows ads.</p>
+  <p class="updated">Last updated: 23 December 2026</p>
+  <p class="intro">Hwelth is a food, fasting, water, weight, step and workout tracker. Your information is stored on your phone. An account and cloud backup are optional, and the app shows ads.</p>
 
   <section>
     <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></span>What Hwelth stores</h2>
     <p>Everything you enter stays in the app's private storage on your phone:</p>
     <ul>
-      <li>Your profile: sex, age, height, weight, activity level, goal and diet.</li>
+      <li>Your profile: first name (optional), sex, age, height, weight, workout habits, job type, usual daily steps, goal and diet.</li>
       <li>Your food log, saved foods, fasts, water, weigh-ins and goal weight.</li>
+      <li>Your workouts, routines, own exercises and notes.</li>
+      <li>Body measurements and progress photos, if you add them.</li>
       <li>Daily step counts.</li>
       <li>Your reminder and app settings.</li>
     </ul>
-    <p class="note">Hwelth never sells your information, and none of your health data (food, fasts, water, weight, steps or profile) is shared with advertisers.</p>
+    <p class="note">Hwelth never sells your information, and none of your health data (food, fasts, water, weight, steps, workouts, measurements, photos or profile) is shared with advertisers.</p>
   </section>
 
   <section>
     <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a5 5 0 01-.6-9.96A6 6 0 0118 9a4 4 0 01-1 9H7z"/></svg></span>Optional account and cloud backup</h2>
     <p>You can use Hwelth without an account. If you choose to sign in with Google or with an email and password, sign-in is handled by Google Firebase Authentication, which stores your email address, your name (if you give one) and a user ID.</p>
-    <p>When you tap "Back up now", a copy of your Hwelth data is uploaded to Google Cloud Firestore, in a space only your account can read. It is kept until you make a new backup or delete your account. "Restore" downloads it to your phone. Google processes this data on our behalf under the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>. Data is encrypted in transit and at rest.</p>
+    <p>When you tap "Back up now", a copy of your Hwelth data is uploaded to Google Cloud Firestore, in a space only your account can read. It includes your workouts and routines, but never your body measurements or progress photos. It is kept until you make a new backup or delete your account. "Restore" downloads it to your phone. Google processes this data on our behalf under the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>. Data is encrypted in transit and at rest.</p>
   </section>
 
   <section>
@@ -143,9 +145,9 @@
   <section>
     <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></span>Permissions and why they're needed</h2>
     <div class="perms">
-      <div class="perm"><strong>Camera and photos</strong><span>Only when you tap Scan label, Photo guess or the barcode button: reading a nutrition label or a barcode, or guessing a food from a photo. All of this happens on your phone. Photos are never uploaded, and they aren't kept after they've been read.</span></div>
-      <div class="perm"><strong>Physical activity</strong><span>Reading your phone's built-in step counter to show daily steps. Only the count is stored.</span></div>
-      <div class="perm"><strong>Notifications</strong><span>Fasting, meal and water reminders that you turn on.</span></div>
+      <div class="perm"><strong>Camera and photos</strong><span>Only when you tap Scan label, Photo guess, the barcode button or Add photo under Progress photos: reading a nutrition label or a barcode, guessing a food from a photo, or adding a progress photo. All of this happens on your phone. Food photos aren't kept after they've been read. Progress photos are the exception: a copy you add there is kept in the app's private storage, without its location, until you delete it. No photo is ever uploaded.</span></div>
+      <div class="perm"><strong>Physical activity</strong><span>Reading your phone's built-in step counter to show daily steps and the steps taken during a workout. Only the counts are stored.</span></div>
+      <div class="perm"><strong>Notifications</strong><span>Fasting, meal, water and workout reminders that you turn on, and the rest timer during a workout.</span></div>
       <div class="perm"><strong>Alarms and starting at boot</strong><span>Making reminders fire on time, and re-arming them after the phone restarts.</span></div>
     </div>
     <p>You can refuse or withdraw any of these in Android settings. The rest of the app keeps working.</p>
@@ -154,14 +156,14 @@
   <section>
     <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg></span>Backups</h2>
     <ul>
-      <li><strong>Backup files you make.</strong> "Back up" in Settings (Profile, then the gear icon) saves your data to a file in a place you choose, such as your Downloads folder or Google Drive. That file is under your control. Anyone who has it can read the data in it, so store it carefully.</li>
-      <li><strong>Android's own backup.</strong> If Android backup is turned on for your Google account, Android may include Hwelth's data in that backup. Google handles that backup under its own privacy policy, and you can turn it off in Android settings.</li>
+      <li><strong>Backup files you make.</strong> "Back up" in Settings (Profile, then the gear icon) saves your data to a file in a place you choose, such as your Downloads folder or Google Drive. That file is under your control. It includes your body measurements, and your progress photos only if you tick that option. "Export workouts" saves your workouts as a spreadsheet file in the same way. Anyone who has these files can read the data in them, so store them carefully.</li>
+      <li><strong>Android's own backup.</strong> If Android backup is turned on for your Google account, Android may include Hwelth's data in that backup, except body measurements and progress photos. Google handles that backup under its own privacy policy, and you can turn it off in Android settings.</li>
     </ul>
   </section>
 
   <section id="delete-account">
     <h2><span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6M14 11v6"/><path d="M6 7l1 13h10l1-13"/><path d="M9 7V4h6v3"/></svg></span>Deleting your data</h2>
-    <p>Uninstalling Hwelth, or clearing its storage in Android settings, deletes everything it stored on your phone. Backup files you made are not deleted, so delete those yourself.</p>
+    <p>"Delete all data" on the Backup screen (from Profile), uninstalling Hwelth, or clearing its storage in Android settings deletes everything it stored on your phone. Backup and spreadsheet files you made are not deleted, so delete those yourself.</p>
     <p>To delete your account and its cloud backup, tap "Delete account" in Settings (Profile, then the gear icon). If you no longer have the app, email the address below from your account's email and we will delete it within 30 days.</p>
   </section>
 
